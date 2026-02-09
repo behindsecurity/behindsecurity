@@ -1,4 +1,4 @@
-Hi there. My name is Guilherme Alves, and I'm an Offensive Security professional specializing in penetration testing and vulnerability research, with over three years of hands-on experience exploiting complex systems across web applications, Active Directory environments, and network infrastructure. Based in Brazil (but I'm also an EU citizen), I hold multiple industry certifications including HTB CPTS, THM PT1, eJPT and CompTIA Security+, and have successfully compromised over 250 vulnerable systems (Hack The Box machines) throughout my career. I'm also currently pursuing the Offensive Security Certified Professional (OSCP) certification.
+Hi there. My name is Guilherme Alves, and I'm an Offensive Security professional specializing in penetration testing. Based in Brazil (but I'm also an EU citizen), I have over three years of hands-on experience exploiting complex systems across web applications, Active Directory environments, and network infrastructure. I hold multiple industry certifications including OSCP, CPTS, PT1, eJPT and CompTIA Security+, and have successfully compromised over 300 vulnerable systems (HTB and OffSec Proving Grounds machines) throughout my career. I'm also currently pursuing the Certified Red Team Operator (CRTO) certification.
 
 ![Views](https://komarev.com/ghpvc/?username=behindsecurity&color=red)
 
@@ -6,8 +6,9 @@ Hi there. My name is Guilherme Alves, and I'm an Offensive Security professional
 
 | Certification | Issuer | Credential |
 | :------------ | :----- | :--------- |
-| **Certified Red Team Operator (CRTO)** | Zero-Point Security | Planned 2026.1 |
-| **Offensive Security Certified Professional (OSCP)** | OffSec | In Progress |
+| **OffSec Experienced Penetration Tester (OSEP)** | OffSec | Planned 2026.2 |
+| **Certified Red Team Operator (CRTO)** | Zero-Point Security | In Progress |
+| **OffSec Certified Professional (OSCP)** | OffSec | [View Credential](https://credentials.offsec.com/a0b5ba1e-31c9-4904-9146-d3fce12151fe#acc.UYq5FKMW) |
 | **HTB Certified Penetration Testing Specialist (CPTS)** | Hack The Box | [View Credential](https://behindsecurity.com/cpts) |
 | **THM Junior Penetration Tester (PT1)** | TryHackMe | [View Credential](https://behindsecurity.com/pt1) |
 | **eLearnSecurity Junior Penetration Tester (eJPTv1)** | INE Security | [View Credential](https://behindsecurity.com/ejpt) |
@@ -31,7 +32,7 @@ _All prolabs credentials verifiable at [HackTheBox Certificates](https://www.hac
 
 ## Projects
 
-### Co-Founder @ hackersOnSteroids (Dec. 2024 - Now)
+### Co-Founder, Team Captain @ hackersOnSteroids (Dec. 2024 - Present)
 
 [hackersOnSteroids](https://hackersonsteroids.org/) is brazil's #1 team on hack the box (htb). around 30 members on our main roster and growing. we're an international crew of hackers, pentesters, software engineers, malware/exploit writers, infra people, mobile sec folks, and some absolute HTB tryhards. based in brazil but we've got people from india, germany, usa, puerto rico, pakistan... basically everywhere.
 
@@ -42,7 +43,7 @@ what we do:
 - infra // blog, collab platform, pentest reporting system, mailserver (@hos.team / @hackersonsteroids.org), plus tools we built ourselves to move faster.
 - partner up // we work with other like-minded teams like [OSI](https://www.offsecinitiative.net/) and other crews globally. because hacking is better together
 
-### Writer @ BehindSecurity (Apr. 2023 - Now)
+### Writer @ BehindSecurity (Apr. 2023 - Present)
 
 My commitment to education and knowledge sharing is evident through my role as the maintainer of [BehindSecurity](https://behindsecurity.com/). Reaching over 6,000 readers per month, I use this online platform to:
 
@@ -65,7 +66,7 @@ A from-scratch build:
 
 ## Education
 
-| Institution | Degree | Expected Graduation Date |
+| Institution | Degree | Graduation Date |
 | :--------: | :--------: | :--------:
 | [FIAP](https://www.linkedin.com/school/fiap/posts/) | Technologist - Cyber Defense | Feb, 2026 |
 
