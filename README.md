@@ -1,6 +1,10 @@
 <img src="assets/hero.svg" width="100%" alt="Guilherme Alves. Peel back the layers, see what they missed. Penetration tester for web, API, Active Directory and network, in Recife, Brazil.">
 
-I'm a penetration tester at **[Thoropass](https://thoropass.com)**. I break into clients' web apps, APIs and internal networks, then help them fix what I found.
+I'm a penetration tester at **[Thoropass](https://thoropass.com)**. I break into clients' systems, then help them fix what I found.
+
+<a href="https://thoropass.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img src="assets/work-light.svg" alt="Thoropass, penetration tester: 40+ clients tested, end to end from scoping to report and retest, testing for SOC 2, ISO 27001, PCI DSS, HIPAA and other frameworks." width="100%"></picture></a>
+
+**What I test:** web apps, APIs, mobile apps, Active Directory, internal and external networks.
 
 <p>
 <a href="mailto:gui.alves@behindsecurity.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-email-dark.svg"><img src="assets/bt-email-light.svg" alt="Email me"></picture></a>
@@ -20,15 +24,15 @@ Working on BSCP and CRTO. Also completed the HTB Pro Labs Dante and Zephyr.
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Two projects. Both still running."></picture></h2>
 
-<a href="https://hackersonsteroids.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-hackersonsteroids-dark.svg"><img src="assets/p-hackersonsteroids-light.svg" alt="hackersOnSteroids" width="100%"></picture></a>
+<a href="https://hackersonsteroids.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-hackersonsteroids-dark.svg"><img src="assets/p-hackersonsteroids-light.svg" alt="hackersOnSteroids: #1 in Brazil on Hack The Box, #7 worldwide at our peak, 34 members, 320+ blog posts" width="100%"></picture></a>
 
-I co-founded and lead this team of 30 security researchers, #1 in Brazil and top 10 worldwide on Hack The Box.
+International Hack The Box team. I co-founded and lead it, and wrote 200+ of the posts on [our blog](https://hos.team/blog).
 
-<a href="https://infomundi.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-infomundi-dark.svg"><img src="assets/p-infomundi-light.svg" alt="Infomundi" width="100%"></picture></a>
+<a href="https://infomundi.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-infomundi-dark.svg"><img src="assets/p-infomundi-light.svg" alt="Infomundi: 29,000+ publishers, 500,000+ stories a day, 200+ countries, 50+ languages" width="100%"></picture></a>
 
 AI-powered world news platform, featured by [TV Jornal](https://www.instagram.com/p/DUi0dA1j9fB/). I co-founded it and lead security engineering.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-published-dark.svg"><img src="assets/h-published-light.svg" alt="Published work. One exploit, four write-ups."></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-published-dark.svg"><img src="assets/h-published-light.svg" alt="Published work. A few to start with."></picture></h2>
 
 <a href="https://hos.team/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/published-dark.svg"><img src="assets/published-light.svg" alt="Find, exploit, write up." width="100%"></picture></a>
 
